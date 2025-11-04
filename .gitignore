@@ -1,0 +1,98 @@
+# Flutter/Dart/Pub related
+**/doc/api/
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+*.lock
+
+# Symbolic links created by Flutter
+.link_file
+
+# IntelliJ related
+*.iml
+.idea/
+.idea_modules/
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/dictionaries
+.idea/libraries
+.idea/shelf/
+
+# VS Code related
+.vscode/
+.history/
+*.code-workspace
+
+# Android related
+android/.gradle/
+android/app/build/
+android/local.properties
+android/key.properties
+android/.settings/
+.gradle/
+build/
+
+# iOS/macOS related
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Flutter/App.framework
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Pods/
+ios/build/
+macos/Flutter/ephemeral/
+macos/Pods/
+macos/build/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+*.lock
+DerivedData/
+
+# Web related
+web/.dart_tool/
+web/.idea/
+web/build/
+
+# Windows related
+windows/build/
+windows/Flutter/ephemeral/
+*.vcxproj.user
+
+# Linux related
+linux/build/
+linux/flutter/ephemeral/
+
+# Firebase / Secret Keys
+google-services.json
+GoogleService-Info.plist
+*.env
+.env
+.env.*
+firebase_options.dart
+
+# Coverage reports
+coverage/
+
+# Others
+.DS_Store
+*.swp
+*.swo
+*.bak
+*.tmp
+*.log
+Thumbs.db
+*.orig
+*.rej
+
+# Packages
+.packages
+pubspec.lock
+
+# Generated plugin registrant
+lib/generated_plugin_registrant.dart
